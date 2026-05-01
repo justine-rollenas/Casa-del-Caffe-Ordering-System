@@ -1,1 +1,1 @@
-# Casa-del-Caffe-Ordering-System
+The Casa del Caffè Ordering System Mobile Application is designed to improve the ordering, payment, and transaction management process for both users and admin. Users can view the menu, place orders, upload proof of payment, and track their order status in real time. Admin can manage orders, verify payments, and update transaction statuses through a streamlined system. The main purpose of the application is to reduce waiting time, improve order accuracy, and create a smooth and efficient digital workflow for coffee shop transactions.
